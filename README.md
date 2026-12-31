@@ -1,5 +1,9 @@
 # Dell Latitude E7470 · Intel DPTF thermal shutdowns
 
+**[Dell DPTF 8.2.10900.330 A03 download and SHA-256 verification → GitHub Release v1.0.0](https://github.com/sclgroup/dell-latitude-e7470-dptf/releases/tag/v1.0.0)**
+
+Dell hosts the installer. The release includes the official download link and a PowerShell command to verify the file.
+
 A troubleshooting guide for Windows users investigating **Kernel-Power Event ID 86** after an Intel Dynamic Platform and Thermal Framework (DPTF) update. It covers how to check the driver version, retain a working release on selected devices and undo the restriction later.
 
 > **Check cooling first.** Stop workloads that trigger shutdowns. Inspect the fan and heatsink, check temperature readings and leave thermal protection enabled. A driver rollback cannot repair a cooling fault.
